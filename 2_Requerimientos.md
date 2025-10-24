@@ -11,3 +11,6 @@
 2. El código debe estar estructurado siguiendo principios SOLID.
 3. El sistema debe ser fácilmente extensible para futuras funcionalidades (como monitoreo de progreso).
 4. Debe incluir pruebas unitarias para los casos principales.
+
+##Entradas y Salidas
+<img width="819" height="413" alt="image" src="https://github.com/user-attachments/assets/ffbbd10a-2520-4fc6-8c5d-c1a5efdcb000" />
